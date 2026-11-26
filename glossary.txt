@@ -1,0 +1,161 @@
+# Boli demo glossary: IIT Delhi lecture terms (opt-in, work order 8).
+# With the file there, a dictation is decoded once more at the key's release
+# with a beam of 4 that favours these words (1 nat a token). Lecture captions
+# are not changed. Your custom words are added to the list.
+
+# Fluid mechanics
+Navier-Stokes
+Reynolds number
+boundary layer
+Bernoulli
+vorticity
+streamline
+stream function
+velocity potential
+kinematic viscosity
+laminar flow
+turbulence
+Prandtl
+Mach number
+Froude number
+Darcy-Weisbach
+Moody chart
+Couette flow
+Poiseuille flow
+Stokes flow
+continuity equation
+control volume
+Lagrangian
+Eulerian
+Kolmogorov
+Rayleigh-Taylor
+Kelvin-Helmholtz
+no-slip condition
+drag coefficient
+
+# Particle mechanics
+Stokes number
+terminal velocity
+Basset force
+Saffman lift
+added mass
+
+# Finance
+EBITDA
+CAGR
+P/E ratio
+WACC
+NPV
+IRR
+Black-Scholes
+Sharpe ratio
+amortization
+working capital
+free cash flow
+discounted cash flow
+debenture
+SEBI
+NIFTY
+Sensex
+
+# IIT Delhi campus
+IIT Delhi
+Vishwakarma Bhavan
+Dogra Hall
+Lecture Hall Complex
+Aravali
+Girnar
+Jwalamukhi
+Kailash
+Karakoram
+Kumaon
+Nilgiri
+Shivalik
+Satpura
+Udaigiri
+Vindhyachal
+Zanskar
+Himadri
+Hauz Khas
+
+# Tools
+Nvidia
+Google Colab
+Kaggle
+PyTorch
+TensorFlow
+NumPy
+MATLAB
+ANSYS Fluent
+OpenFOAM
+COMSOL
+LaTeX
+GitHub
+
+# Boli's own words (work order 11)
+Hinglish
+Boli
+# Indian and international agencies (common English words such as WHO left out:
+# a bonus on "who" would pull ordinary speech)
+IFFCO
+IOCL
+ISRO
+DRDO
+BARC
+RBI
+ONGC
+BHEL
+NTPC
+CSIR
+UGC
+AICTE
+NITI Aayog
+NPTEL
+IMF
+UNESCO
+UNICEF
+WTO
+OECD
+CERN
+# Chemical engineering and chemistry
+stoichiometry
+enthalpy
+entropy
+Gibbs free energy
+Arrhenius
+Le Chatelier
+fugacity
+McCabe-Thiele
+Nusselt number
+Sherwood number
+# Biology and biotech
+CRISPR
+polymerase chain reaction
+Michaelis-Menten
+# Electrical, computing and mathematics
+eigenvalue
+eigenvector
+Fourier transform
+Laplace transform
+Jacobian
+Hessian
+Kirchhoff
+MOSFET
+gradient descent
+backpropagation
+# Physics
+Schrodinger equation
+Hamiltonian
+Heisenberg
+Boltzmann
+Maxwell's equations
+# Finance and management
+EBIT
+ROCE
+ROE
+ROI
+CAPM
+Monte Carlo
+GDP
+GST
+repo rate

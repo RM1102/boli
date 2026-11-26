@@ -1,0 +1,4 @@
+*.gguf
+*.app.zip
+*.dmg
+.DS_Store
