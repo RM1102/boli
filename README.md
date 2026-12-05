@@ -26,11 +26,10 @@ Boli turns speech in English, Hindi or a mix of the two (Hinglish) into text on 
 
 ## The course glossary
 
-`glossary.txt` lists course terms: fluid and particle mechanics, finance, chemistry, biology, electrical and computing, physics, IIT Delhi campus places, and Indian and international agencies. When you release the key, Boli reads your dictation once more and favours these terms: "Navier-Stokes", "EBITDA" and "Google Colab" come out right more often. The words you see while you speak are not changed.
+`glossary.txt` lists course terms: fluid and particle mechanics, finance, chemistry, biology, electrical and computing, physics, IIT Delhi campus places, and Indian and international agencies. While you speak, Boli favours these terms, in dictation and in live lecture captions: "Navier-Stokes", "EBITDA" and "Google Colab" come out right more often. A changed file counts from the next time Boli starts listening; there is no need to restart it.
 
 - **Your own words:** add one term per line to `~/Library/Application Support/app.boli.lectures/glossary.txt`. Lines starting with `#` are notes.
 - **Switching it off:** delete that file.
-- **Lecture captions** are not affected by the glossary.
 
 ## Uninstall
 
@@ -42,4 +41,4 @@ Boli turns speech in English, Hindi or a mix of the two (Hinglish) into text on 
 
 - **Boli** is built on Handy (MIT licence, `LICENSE`).
 - **Speech engine:** transcribe.cpp (MIT licence, `LICENSE-transcribe-cpp`), with Boli's beam-search and glossary additions.
-- **Speech model:** a fine-tune of NVIDIA Nemotron Speech Streaming 3.5 (0.6B), under the base model's licence, OpenMDW-1.1 (https://openmdw.ai/license/1-1/). It was trained on public datasets, each under its own licence: MUCS 2021 (CC BY-SA 4.0), HiACC (CC BY 4.0), FLEURS (CC BY 4.0), LibriSpeech (CC BY 4.0); see `MODEL_NOTICE.md`.
+- **Speech model:** a fine-tune of NVIDIA Nemotron Speech Streaming 3.5 (0.6B), under the base model's licence, OpenMDW-1.1 (https://openmdw.ai/license/1-1/). It was trained only on public speech datasets, each under its own licence: MUCS 2021 (CC BY-SA 4.0), HiACC, IndicVoices, FLEURS, LibriSpeech and Svarah (all CC BY 4.0); see `MODEL_NOTICE.md`.

@@ -1,7 +1,11 @@
 # Boli demo glossary: IIT Delhi lecture terms (opt-in, work order 8).
-# With the file there, a dictation is decoded once more at the key's release
-# with a beam of 4 that favours these words (1 nat a token). Lecture captions
-# are not changed. Your custom words are added to the list.
+# To use it, copy it into the app's data folder as glossary.txt (from the repo):
+#   cp src-tauri/resources/glossary/iitd_demo_glossary.txt ~/Library/Application\ Support/app.boli.lectures/glossary.txt
+# and delete that copy to switch it off. One term per line; # starts a note.
+# With the file there, dictation and lecture captions are decoded live with a
+# beam of 4 that favours these words (1 nat a token; work order 12): a term
+# shows while it is said, and only the last moment of speech can still change.
+# The file is read again when it changes. Your custom words are added to the list.
 
 # Fluid mechanics
 Navier-Stokes
@@ -32,6 +36,16 @@ Rayleigh-Taylor
 Kelvin-Helmholtz
 no-slip condition
 drag coefficient
+ansatz
+Boussinesq
+Peclet number
+Rayleigh number
+Weber number
+Knudsen number
+Strouhal number
+viscoelastic
+rheology
+dissipation
 
 # Particle mechanics
 Stokes number
@@ -92,8 +106,8 @@ COMSOL
 LaTeX
 GitHub
 
-# Boli's own words (work order 11)
-Hinglish
+# Boli's own words (work order 11). Not Hinglish: one phoneme from "English",
+# so a hotword bonus hijacks "English" in ordinary speech.
 Boli
 # Indian and international agencies (common English words such as WHO left out:
 # a bonus on "who" would pull ordinary speech)
@@ -159,3 +173,23 @@ Monte Carlo
 GDP
 GST
 repo rate
+# Consulting and the British Council (work order 12; names only, no everyday
+# words; not Bain, which would pull "ban")
+Kearney
+McKinsey
+Boston Consulting Group
+BCG
+Deloitte
+Accenture
+KPMG
+PwC
+British Council
+IELTS
+Chevening
+MECE
+SWOT analysis
+PESTEL
+Porter's Five Forces
+# IIT Delhi classroom (work order 12). Not Moodle: it would pull "model".
+Kerberos
+Bharti School

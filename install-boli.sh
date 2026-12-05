@@ -5,8 +5,9 @@
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
 DATA="$HOME/Library/Application Support/app.boli.lectures"
-APP_ZIP="$(ls "$HERE"/Boli*.app.zip 2>/dev/null | head -1 || true)"
-MODEL="$(ls "$HERE"/*.gguf 2>/dev/null | head -1 || true)"
+# The newest download first, so files from an earlier release in the same folder are not picked.
+APP_ZIP="$(ls -t "$HERE"/Boli*.app.zip 2>/dev/null | head -1 || true)"
+MODEL="$(ls -t "$HERE"/*.gguf 2>/dev/null | head -1 || true)"
 
 [ "$(uname -m)" = "arm64" ] || { echo "Boli needs an Apple Silicon Mac (M1 or later)."; exit 1; }
 [ -n "$APP_ZIP" ] || { echo "Boli .app.zip not found next to this script."; exit 1; }
